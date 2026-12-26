@@ -1,62 +1,62 @@
-# 1
-#  Find  outputs (Home  work)
-class  Date:
-	pass
-# End of the class
-a =  Date()
-a . dd = 15
-a . mm = 8
-a . yy = 1947
-print(a) # prints type and address
+# # 1
+# #  Find  outputs (Home  work)
+# class  Date:
+# 	pass
+# # End of the class
+# a =  Date()
+# a . dd = 15
+# a . mm = 8
+# a . yy = 1947
+# print(a) # prints type and address
 
 
 
-# 2
-#  Find  outputs (Home  work)
-class   c1:
-	def  __str__(self):
-			return  '25'
-class   c2:
-	def  __str__(self):
-			return   35
-class   c3:
-	def  __str__(self):
-			print('Hyd') # hyd
-class   c4:
-	def  __str__(self , x):
-			return   F'{x}'
-#end of the class
-a = c1()
-b = c2()
-c = c3()
-d = c4()
-print(a) # 25
-# print(b) # throws error as __str__ returns only str
-# print(c) # throws error as it is returning a none type
-# print(d) # error as its expecting a one positional argument
-print(b . __str__()) # 35
-print(c . __str__()) # None
-print(d . __str__(50)) # 50
+# # 2
+# #  Find  outputs (Home  work)
+# class   c1:
+# 	def  __str__(self):
+# 			return  '25'
+# class   c2:
+# 	def  __str__(self):
+# 			return   35
+# class   c3:
+# 	def  __str__(self):
+# 			print('Hyd') # hyd
+# class   c4:
+# 	def  __str__(self , x):
+# 			return   F'{x}'
+# #end of the class
+# a = c1()
+# b = c2()
+# c = c3()
+# d = c4()
+# print(a) # 25
+# # print(b) # throws error as __str__ returns only str
+# # print(c) # throws error as it is returning a none type
+# # print(d) # error as its expecting a one positional argument
+# print(b . __str__()) # 35
+# print(c . __str__()) # None
+# print(d . __str__(50)) # 50
 
 
-#3
-# Find  outputs  (Home  work)
-class  date:
-	def   disp(self):
-		print('dd : ' , self . dd) # 15
-		print('mm : ' , self . mm) # 8
-		print('yy : ' , self . yy) # 1947
-	def  __str__(self):
-		return  F'{self . dd}-{self . mm}-{self . yy}'		
-#end of the class
-a = date()
-a . dd = 15
-a . mm = 8
-a . yy = 1947
-a . disp()
-print(a)  #  15-8-1947
-print(a . __str__())  # 15-8-1947
-print(a . __dict__) # {'dd': 15, 'mm': 8, 'yy': 1947}
+# #3
+# # Find  outputs  (Home  work)
+# class  date:
+# 	def   disp(self):
+# 		print('dd : ' , self . dd) # 15
+# 		print('mm : ' , self . mm) # 8
+# 		print('yy : ' , self . yy) # 1947
+# 	def  __str__(self):
+# 		return  F'{self . dd}-{self . mm}-{self . yy}'		
+# #end of the class
+# a = date()
+# a . dd = 15
+# a . mm = 8
+# a . yy = 1947
+# a . disp()
+# print(a)  #  15-8-1947
+# print(a . __str__())  # 15-8-1947
+# print(a . __dict__) # {'dd': 15, 'mm': 8, 'yy': 1947}
 
 
 #4
@@ -105,7 +105,7 @@ class Student:
         self.gender = input("Enter Student's gender: ")
         self.m = []
         for i in range(3):
-            marks = int(input(f"Enter subject {i}: "))
+            marks = int(input(f"Enter subject {i+1}: "))
             self.m.append(marks)
 
     def compute(self):
@@ -131,9 +131,9 @@ class Student:
     def __str__(self):
         return f"{self.rno}  {self.sname}  {self.gender}  {self.tot}  {self.avg}  {self.grade}"
     
-
-s = Student()
-s.get()
-s.compute()
-s.disp()
-print(s)
+if __name__ == "__main__":
+    s = Student()
+    s.get()
+    s.compute()
+    s.disp()
+    print(s)
